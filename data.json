@@ -120,7 +120,7 @@
     {
       "name": "Mặc Định Theo Skin",
       "killMode": 0,
-      "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/notify_icon/macdinh.PNG"
+      "data": "https://raw.githubusercontent.com/KH4NHTU0N9/aov/main/notify_icon/macdinh.PNG"
     },
     {
       "name": "Airi Thứ Nguyên Vệ Thần",
@@ -550,7 +550,7 @@
     {
       "name": "Mặc Định Theo Skin",
       "skinId": 0,
-      "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/nut_macdinh.png"
+      "data": "https://raw.githubusercontent.com/KH4NHTU0N9/aov/main/nut_macdinh.png"
     },
     {
       "name": "Airi Thứ Nguyên Vệ Thần",
@@ -1652,37 +1652,37 @@
       "name": "Mặc Định",
       "subtitle": "Lính mặc định",
       "minionId": 93000,
-      "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/army/normal.png"
+      "data": "https://raw.githubusercontent.com/KH4NHTU0N9/aov/main/army/normal.png"
     },
     {
       "name": "Biệt đội Cinnamon Desert",
       "subtitle": "Biệt đội Cinnamon Desert - Collab",
       "minionId": 93003,
-      "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/army/cinnamon.png"
+      "data": "https://raw.githubusercontent.com/KH4NHTU0N9/aov/main/army/cinnamon.png"
     },
     {
       "name": "Chuyển Sinh Thành Slime",
       "subtitle": "Yêu tinh, tấn công! - Collab",
       "minionId": 93002,
-      "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/army/goblin.png"
+      "data": "https://raw.githubusercontent.com/KH4NHTU0N9/aov/main/army/goblin.png"
     },
     {
       "name": "Đại chiến người khổng lồ",
       "subtitle": "Attack On Titan - Collab",
       "minionId": 93004,
-      "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/army/titan.png"
+      "data": "https://raw.githubusercontent.com/KH4NHTU0N9/aov/main/army/titan.png"
     },
     {
       "name": "Thám Tử Lừng Danh Conan",
       "subtitle": "Trang phục lính siêu cấp - Collab",
       "minionId": 93001,
-      "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/army/conan.png"
+      "data": "https://raw.githubusercontent.com/KH4NHTU0N9/aov/main/army/conan.png"
     },
     {
       "name": "Turbo - Bà Bà",
       "subtitle": "Lính Chủ Đề Động Cơ",
       "minionId": 93005,
-      "data": "https://raw.githubusercontent.com/apkqiuyak/data/main/army/turbo.png"
+      "data": "https://raw.githubusercontent.com/KH4NHTU0N9/aov/main/army/turbo.png"
     }
   ],
   "_ktaov_meta": {
